@@ -1,0 +1,6 @@
+{
+  "name": "Place History Agent",
+  "description": "Query an n8n AI agent by place name and view historical summaries below the form.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
